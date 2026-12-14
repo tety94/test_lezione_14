@@ -7,8 +7,8 @@ cohorts: auto
 seed: 2026
 logging: {level: INFO}
 figures: {formats: [png, svg], dpi: 300}
-
-analysis:
+dssdfas
+analysis:<dzxdfzdsfsz
   class_width: 5                      # years per age class
   age_variable: age_at_diagnosis      # age_at_diagnosis | age_at_onset (to be confirmed for the study)
   age_range: [15, 84]
